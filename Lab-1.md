@@ -23,7 +23,7 @@ To write python program takes two numbers from the user and perform arithmetic o
 
 Output
 
-![https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-25-51.png](Result)
+![](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-26-24.png)
 
 
 ##  Task 4: <br>
