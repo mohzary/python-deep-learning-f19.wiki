@@ -1,4 +1,3 @@
-# Lab 1
 
 ##  Task 1: <br>
 To State differences between Python 2 and Python 3 version<br>
