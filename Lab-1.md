@@ -15,3 +15,22 @@ Output:
 
 
 ![result](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-02-04.png)
+
+
+##  Task 3: <br>
+To write python program takes two numbers from the user and perform arithmetic operations on them.<br>
+[Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/arithmetic-operations.py)
+
+Output
+
+![https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-25-51.png](Result)
+
+
+##  Task 4: <br>
+To write a python program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex<br>
+[Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/replace-python.py)
+
+
+Output:
+
+![Result](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-47-05.png)
