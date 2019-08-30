@@ -1,5 +1,17 @@
 # Lab 1
 
 ##  Task 1: <br>
-### To State differences between Python 2 and Python 3 version<br>
+To State differences between Python 2 and Python 3 version<br>
 [differences are available here. ](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/Python%202%20vs%203.pdf)
+
+
+##  Task 2: <br>
+To Write a python program that accepts user input as a list of characters from the console. After that, delete at least 2 characters and reverse the result.<br>
+[Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/delete-reverse.py)
+
+
+Output:
+![user input ](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-01-56.png)
+
+
+![result](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-02-04.png)
