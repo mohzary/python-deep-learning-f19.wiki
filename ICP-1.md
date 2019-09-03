@@ -9,6 +9,10 @@ To Write a python program that accepts user input as a list of characters from t
 [Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/delete-reverse.py)
 
 
+Code:
+![code](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-09-02%2022-14-01.png)
+
+
 Output:
 ![user input ](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-01-56.png)
 
@@ -20,6 +24,10 @@ Output:
 To write python program takes two numbers from the user and perform arithmetic operations on them.<br>
 [Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/arithmetic-operations.py)
 
+
+Code:
+![code](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-09-02%2022-14-41.png)
+
 Output
 
 ![](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-08-30%2000-26-24.png)
@@ -29,6 +37,9 @@ Output
 To write a python program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex<br>
 [Code is available here](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/replace-python.py)
 
+
+Code:
+![code](https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-09-02%2022-15-07.png)
 
 Output:
 
