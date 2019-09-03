@@ -1,4 +1,8 @@
-`[Video](<iframe width="1280" height="720" src="https://www.youtube.com/embed/RZMJMkdfQ2o" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>)`
+
+
+## Video: (https://youtu.be/RZMJMkdfQ2o)
+
+<video src="https://youtu.be/RZMJMkdfQ2o" width="320" height="200" controls preload></video>
 
 ##  Task 1: <br>
 To State differences between Python 2 and Python 3 version<br>
