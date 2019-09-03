@@ -2,7 +2,7 @@
 
 ## Video: (https://youtu.be/RZMJMkdfQ2o)
 
-<video src="https://youtu.be/RZMJMkdfQ2o" width="320" height="200" controls preload></video>
+<video src="https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/video/icp1Vedio.flv" poster="https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-09-02%2022-14-01.png" width="320" height="200" controls preload></video>
 
 ##  Task 1: <br>
 To State differences between Python 2 and Python 3 version<br>
