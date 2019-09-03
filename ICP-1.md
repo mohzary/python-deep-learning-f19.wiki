@@ -1,8 +1,9 @@
 
 
-## Video: (https://youtu.be/RZMJMkdfQ2o)
+## Demo Video: (https://youtu.be/RZMJMkdfQ2o)
 
-<video src="https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/video/icp1Vedio.flv" poster="https://github.com/mohzary/python-deep-learning-f19/blob/master/ICP%201/screenshots/Screenshot%20from%202019-09-02%2022-14-01.png" width="320" height="200" controls preload></video>
+[![Demo](http://img.youtube.com/vi/RZMJMkdfQ2o/0.jpg)](http://www.youtube.com/watch?v=RZMJMkdfQ2o "Demo")
+
 
 ##  Task 1: <br>
 To State differences between Python 2 and Python 3 version<br>
