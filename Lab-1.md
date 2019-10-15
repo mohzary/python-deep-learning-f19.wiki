@@ -3,7 +3,7 @@
 | Name | Class ID | Email |
 | :------: | :------: | :------: |
 | Muhammed Mohzary | 20| mm3qz@mail.umkc.edu |
-| Khalid Dhabbah | 14 | kmdk2t@mail.umkc.edu |
+| Khalid Dhabbah | 13 | kmdk2t@mail.umkc.edu |
 
 # Section 1: Basic Python Programming
 ## Introduction
