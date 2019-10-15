@@ -25,19 +25,19 @@ Finally, we write a Python program to retrieve the comparison of the clustering 
 In the evaluation part, to evaluate our work we will show some screenshots of code and the output of each question.
 ### Question 1:
 The input is ababcdxa and the output is abcdx
-![q1](1)
+![Figure1](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure1.png)
 Figure (1): a python program to return the longest substring without repeating characters
 
 ### Question 2:
-![q1](2)
+![Figure2](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure2.png)
 Figure (2): a sorted dictionary with a collection of key values data
 
 ### Question 3:
-![q1](3)
+![Figure3](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure3.png)
 Figure (3): an airline booking reservation management system using OOP 
 
 ### Question 4:
-![q1](4)
+![Figure4](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure4.png)
 Figure (4): Web scraping using BeautifulSoup 
 
 ## Conclusion
@@ -57,14 +57,14 @@ Section 2 objectives are as follows:
 
 ## Approaches
 Examples of approaches we used in this section are removing null values using two different methods. First, we fill some null values using fillna() function with this method we fill null values using mean() function to replace null values with the mean value. Second, sometimes we get few records with null values so we decided to use dropna() function to remove rows with null values.
-![q5](5)
+![Figure5](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure5.png)
 
 Figure (5): handling null values
 
 # Workflow
 Figure 5 shows our workflow to solve machine learning programming section. First, we fetch dataset. Second, we perform exploratory data analysis like remove unneeded features and null values. Third, we split datasets into two parts, the first part will be used to train our models, and the second part will be used to predict and evaluate our model. Fourth, we train our models. Finally, we predict and evaluate the models.
 
-![image](6)
+![Figure6](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure1.png)
 Figure (6): Workflow
 
 ## Datasets (if applicable)
@@ -74,28 +74,36 @@ Finally, the third dataset we used in q8 is video games global sales. The source
 
 ## Evaluation & Discussion
 After we performed exploratory data analysis on the Google play store application dataset. We start training our model using the K-means algorithm. First, we choose the features contains numeric values. Then, we used the Elbow method to find out which clusters number best fits our dataset training. As shown in figure 7  the result of this step indicates that three clusters group is the best number to train our model. So, we train our model again using three clusters. As shown in figure 8 to evaluate our model after prediction we retrieve the silhouette score. The silhouette score of our model is 0.95.
-![image](7)
+![Figure7](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure7-1.png)
+![Figure7](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure7-2.png)
+
 Figure (7): K-means training using Elbow method 
-![image](8)
+
+![Figure8](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure8.png)
 Figure (8): The silhouette score of our model
 
 As shown in figure 9 applications can be divided into three groups.
-![image](9)
+![Figure8](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure8.png)
 Figure(9) Google Play Store Application clusters
 
 After we performed exploratory data analysis on the video game sales dataset we find the correlated features to the target column which is global sales. Then, we split our dataset into two sections training and test datasets. After that, we train our model using linear regression. To evaluate our model after prediction we used R^2 and Root Mean Square Error (RMSE). The R^2 score is 0.99 and the RMSE is 0.0052.
 
-![image](9)
-![image](9)
+![Figure10](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure10-1.png)
+
+![Figure10](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure10-2.png)
+
 Figure(10): correlated features to the target column (global sales)
 
-![image](9)
-![image](9)
+![Figure11](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure11-1.png)
+
+![Figure11](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure11-2.png)
+
 Figure(11): R^2 and RMSE values, and final result.
 
 After we performed exploratory data analysis on the Indian liver patient record in q5, we used classification algorithms such as  Naïve Bayes, SVM, and KNN to predict if the patient has liver problems or not. The result indicates that all three model scores were 100.
 
-![image](9)
+![Figure12](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure12.png)
+
 Figure(12): classification Models results.
 
 ## Conclusion 
