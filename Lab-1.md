@@ -112,3 +112,30 @@ We implement a model to predict if the patient has liver problems or not using N
 # Section 3: Natural Language Processing Programming
 ## Introduction
 In this section, we explain our work on NLP question number 7. We fetch text data from the given file in the question. Then, we summarize the text file using the NLTK library. 
+
+## Objectives
+Section 3 objectives are as follows:
+1. To fetch text data from a file.
+2. To tokenize the text into words.
+3. To apply the lemmatization technique on each word.
+4. To show Trigram for the tokenize word.
+5. To find the top 10 of the most repeated trigrams
+6. To return sentences with the most repeated tri-grams
+
+## Approaches and Workflow
+To solve this question we first install nltk library and its components. First, we fetch text data from a file. After that, we use words tokenize to get all words from the input file. Next, we apply the lemmatization technique on each word. Then, we used nltk  Trigram function for the tokenize word. As a result, we get a list of tuples of repeated words. After that, we find the top 10 of the most repeated trigrams using the collection counter. Finally, we return sentences that contain the most repeated trigrams.
+
+## Evaluation & Discussion
+In this section, we will show the code output:
+![Figure13](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure13.png)
+### To tokenize the text into words
+![Figure14](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure14.png)
+### To apply the lemmatization technique on each word.
+![Figure14](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure14.png)
+### To find the top 10 of the most repeated trigrams
+![Figure15](https://raw.githubusercontent.com/mohzary/python-deep-learning-f19/master/Lab%201/Documentation/Figure15.png)
+### To return sentences with the most repeated tri-grams
+
+## Conclusion
+In this section, we show how we used NLTK to perform some natural language processing tasks on input text file. We fetch text data from a file. After that, we use words tokenize to get all words from the input file. Next, we apply the lemmatization technique on each word. Then, we used nltk  Trigram function for the tokenize word. As a result, we get a list of tuples of repeated words. After that, we find the top 10 of the most repeated trigrams using the collection counter. Finally, we return sentences that contain the most repeated trigrams.
+
