@@ -5,6 +5,8 @@
 | Muhammed Mohzary | 20| mm3qz@mail.umkc.edu |
 | Khalid Dhabbah | 13 | kmdk2t@mail.umkc.edu |
 
+
+Please find the [Video Link here](https://youtu.be/SFFu3MgRB3k)
 # Section 1: Basic Python Programming
 ## Introduction
 In section 1 we explain how we solve lab 1 problems 1, 2, 3, and 4. In this section problems, we illustrate how we used tuples, lists, dictionaries, functions, web scraping,  and object-oriented programming to solve the first four questions. In the first question, we write a Python script to return the longest substring without repeating characters from user input. In question 2, we convert tuple data into a sorted dictionary with a collection of key values data. In the third question,  we write a Python program to implement an airline booking reservation management system using object-oriented programming.	 In question 4, we write a Python program to retrieve the comparison of the clustering algorithms from the scikit-learn website using a web scraping technique.
