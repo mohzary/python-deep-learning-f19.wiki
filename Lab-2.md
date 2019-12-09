@@ -84,6 +84,8 @@ Then, we tried the encoding and decoding on images, the result is shown in the f
 
 The figure below shows our workflow to solve deep learning programming questions. First, we fetch the dataset. Second, we perform exploratory data analysis like remove unneeded features and null values. Third, we split datasets into two parts, the first part will be used to train our models, and the second part will be used to predict and evaluate our model. Fourth, we train our models. Fifth, we predict and evaluate the models. If we get a low accuracy score we change some parameters and re-train our model again and compare the training results with the previous result. 
 
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure16.png)
+
 # Datasets 
 
  In this Lab, we used 5 different datasets. The first dataset we used in q1 is the health insurance data, we get the dataset from Kaggle. It contains 1338 records. The goal is to use linear regression to train our model and help predict the insurance cost. Examples of columns are the age, gender, number of children, region, and cost.
@@ -104,38 +106,36 @@ In this section, we will show some screenshots of the code and the output of eac
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure16.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure17.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure17.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure18.png)
 
 **Tensorboard:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure18.png)
-
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure19.png)
+
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure20.png)
 
 ## Question(2):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure20.png)
-
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure21.png)
 
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure22.png)
+
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure23.png)
 
 ## Question(3):
 
 Model:
 
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure23.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure24.png)
 
 **Result:**
-
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure24.png)
 
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure25.png)
 
@@ -143,45 +143,47 @@ Model:
 
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure27.png)
 
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure28.png)
+
 ## Question(4):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure28.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure29.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure29.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure30.png)
 
 ## Question(5):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure30.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure31.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure31.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure32.png)
 
 ## Question(6):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure32.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure33.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure33.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure34.png)
 
 ## Question(7):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure34.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure35.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure35.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure36.png)
 
 # Conclusion
 
