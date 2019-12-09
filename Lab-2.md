@@ -139,51 +139,53 @@ Model:
 
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure25.png)
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure26.png)
-
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure27.png)
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure26.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure27.png) |
+| :------: | :------: | 
 
 ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure28.png)
+
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure29.png)
+
 
 ## Question(4):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure29.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure30.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure30.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure31.png)
 
 ## Question(5):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure31.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure32.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure32.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure33.png)
 
 ## Question(6):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure33.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure34.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure34.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure35.png)
 
 ## Question(7):
 
 Model:
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure35.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure36.png)
 
 **Result:**
 
-![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure36.png)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure37.png)
 
 # Conclusion
 
