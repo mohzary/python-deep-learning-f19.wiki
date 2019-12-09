@@ -30,7 +30,7 @@ In this report, we explain how we solve lab 2 problems 1 to 7 using deep learnin
 
 In question 1, we built a linear regression model to predict the insurance cost. First, we load our dataset from Kaggle. To select our model features we find out the most correlated features to our target which is the insurance cost. After that, we normalize our data to make it ready for training. Then, we build our sequential model which consists of an input layer, 3 hidden layers, and an output layer. We use mean_squared_error for the loss function and Adam for the optimizer. We set the epochs to be 50. Then, we train our model and evaluate on the test dataset the loss score was 0.0105 and the mean squared error was 0.01008. To improve our model accuracy further, we change some parameters and train our model again. As shown in the figure below, the results indicate that there is no significant change after we change the learning rate, batch size, and optimizer.
 
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure1.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure2.png) |
 | :------: | :------: | 
 | Model loss score in the first training time | Model loss score in the second training time | 
 
@@ -38,47 +38,47 @@ In question 1, we built a linear regression model to predict the insurance cost.
 
 In question 2, we built a logistic regression model to predict heart disease on patients’ datasets from the Cleveland database. First, we load our dataset from Kaggle. After that, we normalize our data to prepare it for training. Then, we build our sequential model which consists of an input layer, 1 hidden layer, and an output layer. We use binary_crossentroby for the loss function and Adam for the optimizer. We use relu, and sigmoid for activation functions. We set the epochs to be 50. Then, we train our model and evaluate on the test dataset the loss score was 0.40 and the accuracy was 81%. 
 
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure3.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure4.png) |
 | :------: | :------: | 
 | Loss score in the validation and training | Accuracy in the validation and training | 
 
 
 To improve our model accuracy further, we add a Dropout layer and one more Dense layer before the output layer. We also change the learning rate. As shown in the figure below, the results indicate that model accuracy increased to 83%, and the loss score decreased to 0.37 from 0.40.
 
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure5.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure6.png) |
 | :------: | :------: | 
 | Loss score in the validation and training | Accuracy in the validation and training | 
 
 
 In question 4 and 5, we create a text classification models to classify the sentences based on writer sentiment. In question 4, we built a CNN model to predict the sentiment in movie reviews. First, we load our dataset from Kaggle. Then, we merge negative and somewhat negative labels to one label as negative, we did the same to positive reviews as well. Next, we get all the sentences and save them in X variable, and the label in the Y variable. After that, we tokenize sentences and get vocabulary to make them ready for training. After that, we encode our label to provide a vector for each label. Then, we build our sequential model which consists of an input layer, 7 hidden layers, and an output layer. We used the CONV1D layer with a filter of size 250. We set our vocabulary size to 10000 and feature size to 300. We use ategorical_crossentropy for the loss function and Adam for the optimizer. We set the epochs to be 25. Then, we train our model and evaluate on the test dataset the loss score was 0.69 and the accuracy was 74.69%. 
  
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure7.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure8.png) |
 | :------: | :------: | 
 | Loss score and accuracy  in the training | Loss score and accuracy the validation | 
 
 
 After that, we used the LSTM model on the same dataset to see if we can improve the accuracy. We used the same methods we used in question 4 except for the model it was different. We have added 2 hidden layers and one of them is an Embedding layer and the second one is LSTM. Then, we train our model and evaluate it on the test dataset, the loss score was 0.63 and the accuracy was 74.83%.
 
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure9.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure10.png) |
 | :------: | :------: | 
 
 
 So, the performance in both CNN and LSTM was similar, we try using hyperparameters tuning to check if we can improve the performance of our two models, but it was not useful in this dataset. We believe that the dataset has a lot of duplicate sentences and short sentences we remove all of them but accuracy has not improved. In question 6, we sued the GridSearchCV hyperparameter optimization technique.
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure11.png)
 
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure12.png)
 
 In question 7, we apply Autoencoders on the MNIST dataset and show the encoding and decoding of a particular image. First, we load our dataset from MNIST. After that, we normalize and reshape the image matrix. Then, we build our functional model which consists of an input layer within an input shape of size 784, 1 encoder layer, and an output layer or we can call it a decoder layer that has the same size of the input layer. We use binary_crossentroby for the loss function and (adadelta) for the optimizer. We use relu, and sigmoid for activation functions. We set the epochs to be 50. Then, we train our model and evaluate on the test dataset the loss score was 0.10 and the accuracy was 81.30%.
 
-| ![image](image) | ![image](image) |
+| ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure13.png) | ![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure14.png) |
 | :------: | :------: | 
 
 
 Then, we tried the encoding and decoding on images, the result is shown in the figure below.
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure15.png)
 
 # Workflow
 
@@ -104,84 +104,84 @@ In this section, we will show some screenshots of the code and the output of eac
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure16.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure17.png)
 
 **Tensorboard:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure18.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure19.png)
 
 ## Question(2):
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure20.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure21.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure22.png)
 
 ## Question(3):
 
 Model:
 
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure23.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure24.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure25.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure26.png)
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure27.png)
 
 ## Question(4):
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure28.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure29.png)
 
 ## Question(5):
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure30.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure31.png)
 
 ## Question(6):
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure32.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure33.png)
 
 ## Question(7):
 
 Model:
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure34.png)
 
 **Result:**
 
-![image](image)
+![image](https://github.com/mohzary/python-deep-learning-f19/blob/master/Lab%202/Documentation/Figure35.png)
 
 # Conclusion
 
